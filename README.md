@@ -1,5 +1,7 @@
 # MiniMax H3 ComfyUI - 8GB VRAM Workflow
 
+🌐 Language: English | [Español](README.es.md)
+
 Optimized MiniMax H3 FL2V workflow for ComfyUI, designed and tested for 8GB VRAM GPUs. Includes low-VRAM settings, first/last-frame video generation, model setup, tested resolutions, and performance notes.
 
 This repository contains a custom adaptation created and tested specifically to run MiniMax H3 FL2V with reduced resources. It is a community workflow, not an official MiniMax or ComfyUI release.

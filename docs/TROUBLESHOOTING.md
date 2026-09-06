@@ -1,5 +1,7 @@
 # Troubleshooting
 
+🌐 Language: English | [Español](es/TROUBLESHOOTING.md)
+
 ## CUDA out of memory
 
 - Confirm that `--lowvram` is enabled.

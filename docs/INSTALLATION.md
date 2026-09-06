@@ -1,5 +1,7 @@
 # Installation
 
+🌐 Language: English | [Español](es/INSTALLATION.md)
+
 This guide assumes a Windows ComfyUI installation with native MiniMax H3 support. The workflow uses native ComfyUI nodes for the H3 graph and two external node packs:
 
 - [`ComfyUI-ClipProj`](https://github.com/nicolab28/ComfyUI-ClipProj) for `ClipProjApply`.

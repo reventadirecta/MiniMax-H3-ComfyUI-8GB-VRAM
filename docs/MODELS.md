@@ -1,5 +1,7 @@
 # Models
 
+🌐 Language: English | [Español](es/MODELS.md)
+
 Do not upload model weights to this repository. Download them from the upstream sources below and place them in your local ComfyUI model folders.
 
 ## Required files

@@ -1,5 +1,7 @@
 # Performance
 
+🌐 Language: English | [Español](es/PERFORMANCE.md)
+
 This log is intentionally conservative. No generation time is invented where an exact measurement has not been recorded.
 
 ## Recommended tested configuration
