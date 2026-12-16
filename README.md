@@ -68,8 +68,12 @@ The workflow depends on the node signatures and model formats available in the r
 
 ## License and third-party components
 
-The original workflow and documentation in this repository are released under the MIT License; see [LICENSE](LICENSE).
+From December 16, 2026, the licensor's own contributions in this repository are offered under the [PolyForm Noncommercial License 1.0.0](LICENSE) (SPDX: `PolyForm-Noncommercial-1.0.0`). See [NOTICE](NOTICE) for copyright and scope. Noncommercial use is permitted subject to the license terms.
 
-This repository is licensed under the MIT License. Model weights and third-party components are NOT covered by this repository's MIT license and remain subject to their respective licenses.
+Commercial use of material available solely under this license, including paid hosting, monetized cloud services and commercial distribution, requires a separate written commercial license from Ando ([@reventadirecta](https://github.com/reventadirecta)). Commercial terms are negotiated individually; no commercial license is granted by this notice.
+
+Previously published MIT-licensed material, including the [snapshot preceding this change](https://github.com/reventadirecta/MiniMax-H3-ComfyUI-8GB-VRAM/tree/ea4ff39a99eb9b599ed361f874231d5fb33ad691), retains its existing MIT permissions. This change does not revoke those permissions or restrict rights independently granted under an upstream license.
+
+Model weights, underlying third-party material, and third-party components remain subject to their respective licenses.
 
 The H3 checkpoint, quantized text encoder, video VAE, ClipProj projection, ComfyUI, and custom nodes are separate projects. Review the license and usage terms at each upstream source before downloading or using them, especially for commercial work.

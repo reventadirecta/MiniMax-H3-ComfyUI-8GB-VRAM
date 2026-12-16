@@ -42,6 +42,6 @@ ComfyUI/
 
 ## Licenses and provenance
 
-The files above are third-party artifacts and are not covered by this repository's MIT license. The W4A8 model card identifies a MiniMax H3 community license; the ClipProj repository identifies its matrices as MIT; the quantized Qwen and VAE artifacts have their own upstream terms and provenance. Read each source repository/model card and any base-model license before use.
+The files above are third-party artifacts and are not covered by this repository's license for original contributions. The W4A8 model card identifies a MiniMax H3 community license; the ClipProj repository identifies its matrices as MIT; the quantized Qwen and VAE artifacts have their own upstream terms and provenance. Read each source repository/model card and any base-model license before use.
 
 The original MiniMax H3 project and official model information are available from [MiniMax-AI/MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3). ComfyUI's repackaged H3 model information is available from [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3), but the exact low-VRAM filenames in this workflow come from the third-party sources listed above.

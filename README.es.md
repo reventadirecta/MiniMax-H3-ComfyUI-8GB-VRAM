@@ -68,8 +68,12 @@ El workflow depende de las firmas de nodos y los formatos de modelo disponibles 
 
 ## Licencia y componentes de terceros
 
-El workflow original y la documentación de este repositorio se publican bajo la licencia MIT; consulta [LICENSE](LICENSE).
+Desde el 16 de diciembre de 2026, las aportaciones propias del titular en este repositorio se ofrecen bajo la [licencia PolyForm Noncommercial 1.0.0](LICENSE) (SPDX: `PolyForm-Noncommercial-1.0.0`). Consulta [NOTICE](NOTICE) para conocer la titularidad y el alcance. Se permite el uso no comercial conforme a los términos de la licencia.
 
-Este repositorio está publicado bajo la licencia MIT. Los pesos de modelos y los componentes de terceros NO están cubiertos por la licencia MIT de este repositorio y siguen sujetos a sus respectivas licencias.
+El uso comercial de material disponible exclusivamente bajo esta licencia, incluido el alojamiento de pago, los servicios monetizados en la nube y la distribución comercial, requiere una licencia comercial independiente y por escrito de Ando ([@reventadirecta](https://github.com/reventadirecta)). Las condiciones comerciales se negocian individualmente; este aviso no concede ninguna licencia comercial.
+
+El material publicado anteriormente bajo MIT, incluida la [versión inmediatamente anterior a este cambio](https://github.com/reventadirecta/MiniMax-H3-ComfyUI-8GB-VRAM/tree/ea4ff39a99eb9b599ed361f874231d5fb33ad691), conserva los permisos MIT ya concedidos. Este cambio no revoca esos permisos ni restringe los derechos otorgados de forma independiente por licencias de origen.
+
+Los pesos de modelos, el material de terceros y los componentes de terceros siguen sujetos a sus respectivas licencias.
 
 El checkpoint H3, el text encoder cuantizado, el video VAE, la proyección ClipProj, ComfyUI y los custom nodes son proyectos separados. Revisa la licencia y las condiciones de uso de cada fuente upstream antes de descargarlos o utilizarlos, especialmente para trabajos comerciales.
